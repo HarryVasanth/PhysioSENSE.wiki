@@ -8,7 +8,7 @@ The **PhysioSENSE** allows developers to incorporate various android compatible 
 
 
 ## **Overview**
-  **PhysioSense** consists of two applications, a mobile application for a smartphone, and a wearable application for an android wear compatible device, such as a smartwatch. Moreover it accommodates various physiological sensors in order facilitate the **PhysioVR** framework.
+  **PhysioSense** consists of two applications, a mobile application for a smartphone, and a wearable application for an android wear compatible device, such as a smartwatch. Moreover it accommodates various physiological sensors in order facilitate potential research implementations.
 
 ![PhysioSense  API - Overview.png](https://bitbucket.org/repo/6agnaq/images/3693968250-PhysioSense%20%20API%20-%20Overview.png)
 
